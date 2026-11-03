@@ -13,12 +13,46 @@
 			border: 1px solid darkgray;
 			box-shadow: 2px 3px 6px darkgray;
 		}
-		h1{
-			text-align: center;
-			font-weight: 300px; 
-			font-family: "Times New Roman"; 
-			font-size: 4rem; 
+	.header2 {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		gap: 15px;
+		width: 100%;
+		margin: 20px auto;
+		margin-left: -70px;
+		padding: 20px;
+	}
+
+.header2 #Oswald {
+    width: 150px;
+    height: auto;
+    animation: spin 1.5s infinite alternate;
+}
+
+.gallery-title {
+    font-weight: 300; 
+    font-family: "Times New Roman", serif; 
+    font-size: 4rem; 
+    text-decoration: underline;
+    margin: 0;
+}
+	.header2 h1 {
+		text-align: center;
+		font-weight: 300; 
+		font-family: "Times New Roman", serif; 
+		font-size: 4rem; 
+		margin: 0;
+	}
+		@keyframes spin {
+			from {
+				transform: rotate(0deg);
+			}
+			to{
+				transform: rotate(360deg);
+			}
 		}
+
 		h2{
 			text-align: center;
 			font-weight: 300px; 
@@ -108,6 +142,8 @@ background: #4a3459;
  		grid-column: 2;      
  		grid-row: 1 / span 5;
 		}
+		
+
 	</style> 
 </head>
 
@@ -121,14 +157,19 @@ background: #4a3459;
 			<a href="Forum.html"><li>Contact Us!</li></a>
 			<a href="Types.html"><li>Popularity</li></a>
 		</ul>
-		
-	<h1><u>Image Gallery</u></h1>
+	<div class="header2">
+		<img id="Oswald" src="Oswald.png" alt="Oswald the Lucky Rabbit">
+		<span class="gallery-title">Image Gallery</span>
+	</div>
+	
 <div class="gridlayout">
  <img src="Koko_the_Clown.webp"> 
  <img src="felix_the_cat_a.webp">
  <img src="tumblr_n987hhoqpf1r337tvo1_250.jpg">
  <img class="tall" src="Trolley_Troubles_official_poster_long.jpg">
 </div>
+
+
 </div>
 </body>
 </html>
