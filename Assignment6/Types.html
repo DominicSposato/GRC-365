@@ -133,6 +133,36 @@ background: #4a3459;
 			text-align: left;
 			text-shadow: 1px 1px 3px grey;
 		}
+		#spawn{
+			display: block;
+			margin: 0 auto 16px auto;
+			padding: 8px 18px;
+			background: black;
+			color: white;
+			border: none;
+			font-family: 'Myriad Pro',  'Helvetica', 'Arial'
+		}
+		#spawn:hover{
+			background: #4a3459
+		}
+		.runner{
+			position: fixed;
+			top: 40%;
+			left: 0;
+			width: 120px;
+			height: auto;
+			z-index: 999;
+			animation: run-across 4s linear forwards;
+		}
+
+		@keyframes run-across{
+			from{ 
+				transform: translateX(100vw) scaleX(1); 
+			}
+			to{ 
+				transform: translateX(-150px) scaleX(1);
+			}
+		}
 	</style> 
 </head>
 
@@ -153,8 +183,24 @@ background: #4a3459;
 			<p>Rubberhose cartoons became popular in the 1920s because they introduced a new, entertaining style of animation that was different from traditional drawings and illustrations. Their characters had flexible, rubber-like arms and legs, exaggerated movements, and expressive faces that made them funny and lively. This style was also easier and faster for animators to draw, allowing studios to produce cartoons more efficiently. The growth of movie theaters helped spread their popularity, as animated shorts were often shown before feature films. Additionally, the rise of jazz music influenced the cartoons’ energetic movements and playful rhythms, making them appealing to audiences. Overall, rubberhose cartoons became popular because of their unique visual style, humor, and connection to the lively entertainment culture of the Roaring Twenties.
 		
 			</p>
+			<button id="spawn" type="button"> Push Me!</button>
+			
 		</div>
 
 </div>
+	<script>
+		const Sbtn = document.getElementById("spawn");
+		Sbtn.addEventListener("click", function(){
+			const img = document.createElement("img");
+			img.src = "run.png";
+			img.className = "runner";
+			img.style.top = (10 + Math.random()*70) + "%";
+			img.addEventListener("animationend", function(){ 
+				img.remove();
+			});
+			document.body.appendChild(img);
+		});
+	
+	</script>
 </body>
 </html>
