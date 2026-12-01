@@ -1,0 +1,278 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+	body {
+		background: #eaf7fd;
+		font-family: "Fira Sans", "Noto Sans Linear A", Arial, sans-serif;
+		color: #12213f;
+		line-height: 1.6;
+	}
+
+	#page {
+		width: 100%;
+		max-width: 928px;
+		background: #fff;
+		margin: 0 auto;
+		border: 1px solid darkgray;
+		box-shadow: 2px 3px 6px darkgray;
+		overflow: hidden;
+	}
+
+	h1, h2, h3 {
+		font-family: "BBH Bogle", Impact, sans-serif;
+		font-weight: 400;
+		letter-spacing: .04em;
+		line-height: 1.1;
+		margin: 0 0 .6rem;
+	}
+	p { 
+		margin: 0 0 1rem; 
+	}
+	a { 
+		color: #1456b8; 
+	}
+	a:hover { 
+		color: #e5640a; 
+	}
+	.top-bar {
+		display: grid;
+		grid-template-columns: 1fr auto 1fr;
+		align-items: center;
+		padding: 1.2rem 2.5rem;
+		background: #0a2d6e;
+		border-bottom: 4px solid #ff7a1a;
+	}
+	.bar-left { justify-self: start; display: flex; gap: 2rem; }
+	.bar-right { justify-self: end; display: flex; gap: 2rem; }
+	.bar-logo {
+		font-family: "BBH Bogle", Impact, sans-serif;
+		font-size: 1.6rem;
+		letter-spacing: .06em;
+		color: #fff;
+		text-decoration: none;
+	}
+	.bar-logo span { color: #ff7a1a; }
+	.bar-link {
+		color: #fff;
+		text-decoration: none;
+		font-weight: 700;
+		padding-bottom: 2px;
+		border-bottom: 3px solid transparent;
+	}
+	.bar-link:hover { color: #8fd3f4; }
+	.bar-link[aria-current="page"] { border-color: #ff7a1a; }
+	.banner {
+			background: #0a2d6e;
+			color: #fff;
+			text-align: center;
+			padding: 3rem 5%;
+		}
+	.banner h1 { font-size: 3.5rem; margin-bottom: .5rem; }
+	.banner h1 span { color: #ff7a1a; }
+	.banner p { max-width: 55ch; margin: 0 auto 1rem; font-size: 1.1rem; }
+	.home-banner h1 { font-size: 4.5rem; }
+	.section {
+		width: 90%;
+		max-width: 824px;
+		margin: 0 auto;
+		padding: 2rem 0;
+	}
+	.section h2 {
+		font-size: 2.2rem;
+		color: #0a2d6e;
+		display: inline-block;
+		border-bottom: 4px solid #ff7a1a;
+		margin-bottom: 1.2rem;
+	}
+	.band { background: #eaf7fd; }
+	.card {
+		background: #fff;
+		border: 2px solid #8fd3f4;
+		border-radius: 8px;
+		overflow: hidden;
+	}
+	.card:hover { border-color: #ff7a1a; }
+	.card img { width: 100%; height: 170px; object-fit: cover; display: block; }
+	.card-body { padding: 1rem; }
+	.card-body h3 { color: #0a2d6e; font-size: 1.5rem; }
+	.card-body p:last-child { margin-bottom: 0; }
+	.card-link { display: block; text-decoration: none; color: inherit; }
+	.services, .today { display: flex; flex-wrap: wrap; gap: 1rem; }
+	.services .card { flex: 1 1 230px; }
+	.today div {
+		flex: 1 1 170px;
+		background: #fff;
+		border-left: 6px solid #ff7a1a;
+		padding: .8rem 1rem;
+	}
+	.today .time {
+		font-family: "BBH Bogle", Impact, sans-serif;
+		font-size: 1.4rem;
+		color: #e5640a;
+	}
+	.today p { margin: 0; }
+	.footer {
+		background: #0a2d6e;
+		color: #fff;
+		text-align: center;
+		padding: 1.5rem 5%;
+		border-top: 4px solid #ff7a1a;
+	}
+	.footer p { margin: 0 0 .3rem; }
+	.footer a { color: #8fd3f4; font-weight: 700; }
+	.footer a:hover { color: #ff7a1a; }
+	.footer .small { font-size: .85rem; opacity: .75; }
+.grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+		gap: 1rem;
+	}
+	.grid-featured {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 1rem;
+	}
+	.grid-featured .card img { height: 220px; }
+
+	.game-time { font-weight: 700; color: #e5640a; margin-bottom: .3rem; }
+	.matchup { font-weight: 700; margin-bottom: .2rem; }
+	.meta { color: #4a5a7a; font-size: .95rem; }
+
+	.link-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+		gap: 1rem;
+	}
+	.link-grid a {
+		display: block;
+		background: #0a2d6e;
+		color: #fff;
+		text-align: center;
+		text-decoration: none;
+		font-weight: 700;
+		padding: .8rem;
+		border-radius: 6px;
+		border-bottom: 4px solid #ff7a1a;
+	}
+	.link-grid a:hover { background: #1456b8; color: #fff; }
+	.food-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+	.price { font-family: "BBH Bogle", Impact, sans-serif; font-size: 1.5rem; color: #e5640a; }
+	.ingredients { font-size: .95rem; color: #4a5a7a; }
+.contact-wrap { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+	form {
+		flex: 2 1 340px;
+		background: #eaf7fd;
+		border: 2px solid #8fd3f4;
+		border-radius: 8px;
+		padding: 1.5rem;
+	}
+	.info {
+		flex: 1 1 200px;
+		background: #0a2d6e;
+		color: #fff;
+		border-radius: 8px;
+		padding: 1.5rem;
+		border-bottom: 5px solid #ff7a1a;
+	}
+	.info h2 { color: #fff; border: 0; display: block; }
+	.info strong { color: #ff7a1a; }
+	.info a { color: #8fd3f4; }
+	label { display: block; font-weight: 700; margin-bottom: .3rem; color: #0a2d6e; }
+	input, select, textarea {
+		width: 100%;
+		padding: .6rem;
+		margin-bottom: 1.2rem;
+		font: inherit;
+		color: #12213f;
+		background: #fff;
+		border: 2px solid #8fd3f4;
+		border-radius: 6px;
+	}
+	@media (max-width: 700px) {
+		.top-bar { grid-template-columns: 1fr; justify-items: center; gap: 1rem; padding: 1rem; }
+		.bar-left, .bar-right { justify-self: center; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; }
+		.bar-logo { order: -1; }
+		.banner h1, .home-banner h1 { font-size: 2.8rem; }
+	}
+	</style>
+</head>
+
+<body>
+	<div id="page">
+
+	<header class="top-bar">
+		<nav class="bar-left" aria-label="Main">
+			<a href="index.html" class="bar-link" aria-current="page">Home</a>
+			<a href="schedule.html" class="bar-link">Sports Schedule</a>
+		</nav>
+
+		<a href="index.html" class="bar-logo">Tailgate <span>Beach Club</span></a>
+
+		<nav class="bar-right" aria-label="Pages">
+			<a href="food.html" class="bar-link">Food Ordering</a>
+			<a href="contact.html" class="bar-link">Contact Us</a>
+		</nav>
+	</header>
+<section class="banner">
+		<h1>Contact <span>Us</span></h1>
+		<p>Ask a question, file a complaint, or set up a day to come to the venue.</p>
+	</section>
+<section class="section">
+		<div class="contact-wrap">
+
+			<form id="contact-form">
+				<label for="name">Your name</label>
+				<input type="text" id="name" name="name" required autocomplete="name">
+
+				<div class="form-row">
+					<div>
+						<label for="email">Email</label>
+						<input type="email" id="email" name="email" required autocomplete="email">
+					</div>
+					<div>
+						<label for="phone">Phone (optional)</label>
+						<input type="tel" id="phone" name="phone" autocomplete="tel">
+					</div>
+				</div>
+
+				<label for="reason">What is this about?</label>
+				<select id="reason" name="reason">
+					<option value="question">I have a question</option>
+					<option value="complaint">I want to file a complaint</option>
+					<option value="visit">I want to set up a day to visit</option>
+				</select>
+
+				<div class="form-row">
+					<div>
+						<label for="date">Visit date</label>
+						<input type="date" id="date" name="date">
+					</div>
+					<div>
+						<label for="guests">Number of guests</label>
+						<input type="number" id="guests" name="guests" min="1" max="50" value="2">
+					</div>
+				</div>
+				<p class="hint">Only fill out the date and guests if you are planning a visit.</p>
+
+				<label for="message">Message</label>
+				<textarea id="message" name="message" required></textarea>
+
+				<button class="btn" type="submit">Send message</button>
+			
+			</form>
+	</div>
+			</section>
+	<footer class="footer">
+		<p>Tailgate Beach Club, Las Vegas, NV</p>
+		<p>Questions or want to plan a visit? <a href="contact.html">Contact us</a></p>
+		<p class="small">2026 Tailgate Beach Club</p>
+	</footer>
+	</div>
+</body>
+</html>
